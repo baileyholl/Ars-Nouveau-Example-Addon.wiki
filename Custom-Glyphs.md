@@ -72,5 +72,7 @@ public class ExampleConfig {
 }
 ```
 And call this registerGlyphConfigs from your mod constructor as you did above.
+To add additional config values to your glyph, override AbstractSpellPart#buildConfig and add your new values. For examples, see the EffectHarm class in Ars Nouveau.
 
+Boot up your world and spawn in a new Creative Spell Book. Your new test glyph should appear!
 
