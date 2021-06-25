@@ -1,0 +1,1 @@
+Full documentation of Ars Nouveau is best found at the Ars Nouveau repository! https://github.com/baileyholl/Ars-Nouveau
