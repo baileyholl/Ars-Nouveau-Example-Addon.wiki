@@ -8,6 +8,7 @@ To begin, add Ars Nouveau to your **build.gradle**. Using Cursemaven is recommen
     `compileOnly fg.deobf("curse.maven:exp-401955:3363836")`
 
 **TOML Configuration**
+
 To ensure your mod loads AFTER Ars Nouveau, add Ars Nouveau to your dependencies in your mods.toml:
 ```toml
 [[dependencies.examplemod]]
