@@ -7,6 +7,17 @@ To begin, add Ars Nouveau to your **build.gradle**. Using Cursemaven is recommen
     `runtimeOnly fg.deobf("curse.maven:exp-401955:3363836") `
     `compileOnly fg.deobf("curse.maven:exp-401955:3363836")`
 
+**TOML Configuration**
+To ensure your mod loads AFTER Ars Nouveau, add Ars Nouveau to your dependencies in your mods.toml:
+```toml
+[[dependencies.examplemod]]
+    modId="ars_nouveau"
+    mandatory=true
+    versionRange="[1.18.11,)"
+    ordering="AFTER"
+    side="BOTH"
+```
+
 **Mixin Errors**
 
 Add the Sponge repo to your repositories: https://github.com/baileyholl/Ars-Nouveau-Example-Addon/blob/834f5d8b5d07dd86c92f4435fc9a935d3964783f/build.gradle#L7
