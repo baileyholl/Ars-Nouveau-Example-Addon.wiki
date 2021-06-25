@@ -74,5 +74,31 @@ public class ExampleConfig {
 And call this registerGlyphConfigs from your mod constructor as you did above.
 To add additional config values to your glyph, override AbstractSpellPart#buildConfig and add your new values. For examples, see the EffectHarm class in Ars Nouveau.
 
-Boot up your world and spawn in a new Creative Spell Book. Your new test glyph should appear!
 
+### Finishing Up
+
+Boot up your world and spawn in a new Creative Spell Book. Your new test glyph should appear! You will notice that the assets such as the icon and name are all missing, so lets fix that.
+
+For the localization, add the following entries to your lang:
+```json
+{
+	"ars_nouveau.glyph_desc.test": "This is my test!",
+	"ars_nouveau.glyph_name.test": "Test",
+	"item.ars_nouveau.glyph_test": "Glyph of Testing"
+}
+```
+
+For the icon, create a new folder in your assets folder and name it ars_nouveau. Because Ars Nouveau generates your glyph item for you, you will need to add assets under the Ars Nouveau mod ID. In ars_nouveau/models/item, add a new glyph_test.json and create your item model:
+
+```json
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ars_nouveau:items/test"
+  }
+}
+```
+
+In ars_nouveau/textures/items, add a new item texture and name it test.png. This example project has blank glyphs for you to customize! https://github.com/baileyholl/Ars-Nouveau-Example-Addon/tree/1.16.x/src/main/resources/assets
+
+Once you have given your glyph an icon and localizations, you are done!
