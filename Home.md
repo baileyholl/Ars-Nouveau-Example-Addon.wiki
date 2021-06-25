@@ -1,5 +1,6 @@
 ### Getting Started
-Developing an addon for Ars Nouveau requires knowledge of Java, and a basic understanding of forge and Minecraft Modding.
+Developing an addon for Ars Nouveau requires knowledge of Java, and a basic understanding of forge and Minecraft Modding. Either fork this repository or follow along below!
+
 To begin, add Ars Nouveau to your **build.gradle**. Using Cursemaven is recommended and documentation is found here: https://www.cursemaven.com/. For an example, use this mod's gradle file: https://github.com/baileyholl/Ars-Nouveau-Example-Addon/blob/1.16.x/build.gradle
 
    A cursemaven sample for Ars Nouveau version 1.18.11:
