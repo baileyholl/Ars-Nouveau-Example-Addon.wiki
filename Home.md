@@ -4,8 +4,8 @@ To begin, add Ars Nouveau to your **build.gradle**. Using Cursemaven is recommen
 
    A cursemaven sample for Ars Nouveau version 1.18.11:
 
-    `runtimeOnly fg.deobf("curse.maven:exp-401955:3363836") `
-    `compileOnly fg.deobf("curse.maven:exp-401955:3363836")`
+    runtimeOnly fg.deobf("curse.maven:exp-401955:3363836") 
+    compileOnly fg.deobf("curse.maven:exp-401955:3363836")
 
 **TOML Configuration**
 
